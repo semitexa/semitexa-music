@@ -31,6 +31,12 @@
         "semitexa-module": {
             "name": "music",
             "description": "Music player (UI-skill) with a bundled royalty-free ambient playlist"
+        },
+        "semitexa": {
+            "floors": {
+                "semitexa/core": "next",
+                "semitexa/llm": "next"
+            }
         }
     },
     "keywords": [
